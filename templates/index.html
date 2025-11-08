@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>California Housing Price Prediction</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    form {
+      background: #fff;
+      padding: 25px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 320px;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 10px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="/predict" method="post">
+    <h2>House Price Prediction</h2>
+
+    <label for="MedInc">Median Income (MedInc)</label>
+    <input type="text" id="MedInc" name="MedInc" placeholder="Enter median income" required>
+
+    <label for="AveRooms">Average Rooms (AveRooms)</label>
+    <input type="text" id="AveRooms" name="AveRooms" placeholder="Enter average rooms" required>
+
+    <label for="AveOccup">Average Occupancy (AveOccup)</label>
+    <input type="text" id="AveOccup" name="AveOccup" placeholder="Enter average occupancy" required>
+
+    <button type="submit">Predict</button>
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+flask
+numpy
+uvicorn
+scikit-learn
+pandas
